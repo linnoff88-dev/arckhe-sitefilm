@@ -1,6 +1,8 @@
 # inema-sitefilm — Sinal
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sitefilm/)
 
-Site scroll-film do [ARCKHÉ AI](https://arckhe): a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill [scroll-film-studio](https://github.com/linnoff88-dev/fable5skill) (fable5skill).
+
+Site scroll-film do [ARCKHÉ AI](https://arckhe): a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill [scroll-film-studio](https://github.com/linnoff88-dev/arckhe-fable5skill) (fable5skill).
 
 **Jornada:** Ruído (dados dispersos) → Convergência → Núcleo → Rede → Portal — literalizando o slogan "acesso centralizado aos seus cursos e plataformas".
 
