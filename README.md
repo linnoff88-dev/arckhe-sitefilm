@@ -1,4 +1,4 @@
-# inema-sitefilm — Sinal
+# arckhe-sitefilm — Sinal
 [![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sitefilm/)
 
 
