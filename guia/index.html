@@ -33,20 +33,21 @@ img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
 </style>
 </head>
 <body>
-<div class="hero"><h1>arckhe-sitefilm — Sinal</h1><p>Site scroll-film do [ARCKHÉ AI](https://arckhe): a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill [scroll-film-studio](http...</p></div>
+<div class="hero"><h1>arckhe-sitefilm — Sinal</h1><p>Site scroll-film do <a href="https://arckhe">ARCKHÉ AI</a>: a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill <a href="http...</p></div>
 <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/guia/">Guia</a></div>
 <div class="wrap">
 <h1>arckhe-sitefilm — Sinal</h1>
-<p>Site scroll-film do <a href="https://arckhe">ARCKHÉ AI</a>: a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill <a href="https://github.com/linnoff88-dev/arckhe-fable5skill">scroll-film-studio</a> (fable5skill).</p>
+<p><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/guia/"><img src="https://linnoff88-dev.github.io/arckhe-sitefilm/capa/capa.png" alt="ARCKHÉ AI"></a></p>
+<p>Site scroll-film do <a href="https://arckhe">ARCKHÉ AI</a>: a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill <a href="https://github.com/linnoff88-dev/arckhe-fable5skill">scroll-film-studio</a> (fable5skill">scroll-film-studio</a>.</p>
 <p><strong>Jornada:</strong> Ruído (dados dispersos) → Convergência → Núcleo → Rede → Portal — literalizando o slogan "acesso centralizado aos seus cursos e plataformas".</p>
 <h2>As 5 versões (menu no topo de todas)</h2>
 <table>
 <tr><th>Versão</th><th>URL</th><th>Lane / Engine</th><th>Estética</th></tr>
-<tr><th>**Filme I**</th><th>[/](https://linnoff88-dev.github.io/arckhe-sitefilm/)</th><th>Lane C — Agnes AI (US$0), keyframes interpolados</th><th>partículas ciano/violeta, orgânico</th></tr>
-<tr><th>**Filme II**</th><th>[/index2.html](https://linnoff88-dev.github.io/arckhe-sitefilm/index2.html)</th><th>Lane C (mesma footage) — *Director&#x27;s Cut*</th><th>abertura com o filme dentro das letras SINAL, voo pela tipografia, dots de capítulo clicáveis, timeline de scrub</th></tr>
-<tr><th>**Filme III**</th><th>[/index3.html](https://linnoff88-dev.github.io/arckhe-sitefilm/index3.html)</th><th>Lane B — Kie.ai Seedance v1 Lite (720p)</th><th>neon-geométrico, túnel roxo/verde</th></tr>
-<tr><th>**Code I**</th><th>[/lane-a.html](https://linnoff88-dev.github.io/arckhe-sitefilm/lane-a.html)</th><th>Lane A — GSAP + Lenis puro</th><th>vertical, ciano, partículas em canvas</th></tr>
-<tr><th>**Code II**</th><th>[/lane-a2.html](https://linnoff88-dev.github.io/arckhe-sitefilm/lane-a2.html)</th><th>Lane A v2 — corrida horizontal pinada</th><th>âmbar, números outline, containerAnimation</th></tr>
+<tr><th><strong>Filme I</strong></th><th><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/guia/">/</a></th><th>Lane C — Agnes AI (US$0), keyframes interpolados</th><th>partículas ciano/violeta, orgânico</th></tr>
+<tr><th><strong>Filme II</strong></th><th><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/index2.html">/index2.html</a></th><th>Lane C (mesma footage) — *Director's Cut*</th><th>abertura com o filme dentro das letras SINAL, voo pela tipografia, dots de capítulo clicáveis, timeline de scrub</th></tr>
+<tr><th><strong>Filme III</strong></th><th><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/index3.html">/index3.html</a></th><th>Lane B — Kie.ai Seedance v1 Lite (720p)</th><th>neon-geométrico, túnel roxo/verde</th></tr>
+<tr><th><strong>Code I</strong></th><th><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/lane-a.html">/lane-a.html</a></th><th>Lane A — GSAP + Lenis puro</th><th>vertical, ciano, partículas em canvas</th></tr>
+<tr><th><strong>Code II</strong></th><th><a href="https://linnoff88-dev.github.io/arckhe-sitefilm/lane-a2.html">/lane-a2.html</a></th><th>Lane A v2 — corrida horizontal pinada</th><th>âmbar, números outline, containerAnimation</th></tr>
 </table>
 <h2>Como cada filme foi feito</h2>
 <ul>
@@ -56,7 +57,7 @@ img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
 <li><strong>Code I/II:</strong> zero assets — só GSAP/ScrollTrigger/Lenis de CDN; jank max ~17-19ms.</li>
 </ul>
 <h2>Verificação</h2>
-<p>Todas as páginas implementam o contrato de dev da skill: <code>?jump=<scrollY></code> pousa pré-rolado e <code>window.__ready</code> sinaliza página pronta. <code>verify.js</code> (puppeteer-core + Chromium) tira screenshots em qualquer ponto do scroll e roda o teste de jank (p95/max de deltas de rAF, nunca FPS médio).</p>
+<p>Todas as páginas implementam o contrato de dev da skill: <code>?jump=&lt;scrollY&gt;</code> pousa pré-rolado e <code>window.__ready</code> sinaliza página pronta. <code>verify.js</code> (puppeteer-core + Chromium) tira screenshots em qualquer ponto do scroll e roda o teste de jank (p95/max de deltas de rAF, nunca FPS médio).</p>
 <pre>
 python3 -m http.server 8931          # servir local
 node verify.js jank http://localhost:8931/index.html
@@ -71,7 +72,6 @@ lane-a.html       Code I  (GSAP vertical)           fal-chain.sh  runner fal.ai
 lane-a2.html      Code II (GSAP horizontal âmbar)   verify.js     harness puppeteer
 </pre>
 <p>Intermediários de build (clipes brutos, keyframes) ficam fora do repo (<code>.gitignore</code>) — só o runtime é publicado. Nenhuma API key no repositório.</p>
-</div>
 <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-sitefilm">arckhe-sitefilm</a></div>
 </body>
 </html>
